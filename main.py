@@ -203,7 +203,7 @@ def main():
         # Add new user message to history
         message_history.append(HumanMessage(content=query))
 
-        state = {
+        state: AgentState = {
             "messages": message_history.copy(),
             "validated_tools": [],
         }
