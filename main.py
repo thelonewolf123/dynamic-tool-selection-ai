@@ -226,7 +226,7 @@ if __name__ == "__main__":
     pip install langgraph langchain langchain-openai langchain-core
 
     🔑 Set your OpenRouter API key:
-    export OPENROUTER_API_KEY='your-key-here'
+    export API_KEY='your-key-here'
     """
     )
 
